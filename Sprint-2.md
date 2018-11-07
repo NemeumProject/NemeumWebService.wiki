@@ -1,6 +1,6 @@
 ## Sprint Planning
 
-### Sprint Planning 1 (23-10-2018)
+### Sprint Planning 1 (07-11-2018)
 
 | Assistant  | Role  |  
 |---|---|
@@ -48,7 +48,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 
 ## Sprint Reviews
-# Sprint Review 2 (05-11-2018)
+# Sprint Review 2 
 
 #### Work Scheduled/Performed
 
