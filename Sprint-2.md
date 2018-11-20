@@ -154,6 +154,12 @@ In conclusion, we checked the work that we have done until the meeting and we re
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
+| Database | Create the database in the pgAdmin | Yes |
+| Datasource | Create the datasource beetwen the application and database | Yes |
+| Connection | Connect the database with the application | Yes |
+| Beans | Define the beans in the project | Yes |
+| Queries | Create the first queries with the database | Yes |
+| Administrator page | Template of the initial administrator page | Yes |
 
 
 #### Burn-down Graph
