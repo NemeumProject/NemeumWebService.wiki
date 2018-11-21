@@ -182,7 +182,8 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Client Improvement  | Description |  
 |---|---|
 | Queries | It needs to be more functional  |  
-| Validations  |  It needs to validate the field inputs of the user | 
+| Validations  |  It needs to validate the field inputs of the user |
+| Styles | Put styles in the web |  
 #### Sprint Restrospective
 
 # Sprint Retrospective Title (20-11-2018)
@@ -198,16 +199,14 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Antonio  | Needs improvement the visual part |   
-| Antonio |  Needs to put validations |  
+| All the team | Be more regularly with the work |    
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Put styles in the web |   
-| Action 2 |  Put validations in the user's fields  |  
-| Action 3 |  Do more functionalities for the admin  |
+| Action 1  | Be more regularly with the work |   
+| Action 2 |  Work more hard in the the start of the sprint  |  
 
 ## Next Sprint Team Organization
 
